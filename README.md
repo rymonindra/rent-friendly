@@ -12,6 +12,10 @@ An intentionally vulnerable PHP/MySQL social network for learning common web att
 - Attacker-side helper pages in `attacker/` for lab exercises
 - Standalone profile lab page in `standalone/`
 
+## Development environment
+
+Built and tested by the author on **Kali Linux** with the **Apache** web server, PHP, and MySQL/MariaDB.
+
 ## Prerequisites
 
 - PHP 8.x
